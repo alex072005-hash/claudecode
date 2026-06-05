@@ -12,3 +12,7 @@ A workspace for experimenting with Claude Code.
 
 - Node.js 18+
 - A Claude account
+
+## Contributing
+
+Contributions are welcome! Feel free to open an issue or submit a pull request.
